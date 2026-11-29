@@ -1,0 +1,201 @@
+{
+  "profile": "florida-land-v0.1",
+  "baseline_date": "2026-11-29",
+  "case_applicability": "NOT_ASSESSED",
+  "refresh": "Before each material case decision; prior baseline is not current applicability proof.",
+  "records": [
+    {
+      "id": "FL-604.71",
+      "kind": "statute",
+      "reference": "604.71",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/604.71",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Residential garden preemption; general-rule exceptions. No express own-consumption-only limit; not automatic commercial-use permission."
+    },
+    {
+      "id": "HB145-2019",
+      "kind": "unpassed_bill",
+      "reference": "HB145/2019",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/145",
+      "edition": "session-specific",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Laid on table 2019-05-01; companion CS/SB82 passed."
+    },
+    {
+      "id": "SB82-2019",
+      "kind": "enacted_bill",
+      "reference": "CS/SB82/2019",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/82",
+      "edition": "session-specific",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Senate bill; Governor approved 2019-06-24; Ch.2019-120 recorded 2019-06-25; effective 2019-07-01."
+    },
+    {
+      "id": "FL-720.3045",
+      "kind": "statute",
+      "reference": "720.3045",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/720.3045",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "HOA parcel owner/tenant protection subject to specified nonvisibility and law/ordinance qualification; originated 2023, amended 2024."
+    },
+    {
+      "id": "HB1203-2024",
+      "kind": "enacted_bill",
+      "reference": "HB1203/2024",
+      "url": "https://www.flsenate.gov/Session/Bill/2024/1203",
+      "edition": "session-specific",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Ch.2024-221; effective 2024-07-01; amended section 720.3045."
+    },
+    {
+      "id": "HB145-2026",
+      "kind": "vetoed_bill",
+      "reference": "HB145/2026",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/145",
+      "edition": "session-specific",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Claims Against the Government; vetoed 2026-06-30, veto message received 2026-09-01. Not garden law."
+    },
+    {
+      "id": "FL-373.185",
+      "kind": "statute",
+      "reference": "373.185",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/373.185",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Florida-Friendly Landscaping definition and restrictions on prohibitions; prove qualification and rights on land."
+    },
+    {
+      "id": "FL-823.14",
+      "kind": "statute",
+      "reference": "823.14",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/823.14",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Distinct nuisance and local-regulation protections; statutory predicates and exceptions must be tested."
+    },
+    {
+      "id": "FL-163.3162",
+      "kind": "statute",
+      "reference": "163.3162",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/163.3162",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Agricultural Lands and Practices; check particular subsection and farm/activity predicates."
+    },
+    {
+      "id": "FL-193.461",
+      "kind": "statute",
+      "reference": "193.461",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/193.461",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Bona fide commercial agricultural use for tax classification; not development authorization."
+    },
+    {
+      "id": "FL-720.311",
+      "kind": "statute",
+      "reference": "720.311",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/720.311",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "HOA dispute-specific presuit mediation with exclusions, election/recall and emergency pathways."
+    },
+    {
+      "id": "FL-718.1255",
+      "kind": "statute",
+      "reference": "718.1255",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/718.1255",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Condominium ADR; assess dispute definitions, exclusions and applicable process."
+    },
+    {
+      "id": "FL-70.001",
+      "kind": "statute",
+      "reference": "70.001",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/70.001",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Bert Harris research baseline; requires case-specific statutory and procedural assessment."
+    },
+    {
+      "id": "FL-500.80",
+      "kind": "statute",
+      "reference": "500.80",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/500.80",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Cottage food research baseline; distinguish food and business activities."
+    },
+    {
+      "id": "FL-570.85",
+      "kind": "statute",
+      "reference": "570.85",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/570.85",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Agritourism; verify relevant predicates, exceptions and linked definitions/notices for each case."
+    },
+    {
+      "id": "FL-570.87",
+      "kind": "statute",
+      "reference": "570.87",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/570.87",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Agritourism; verify relevant predicates, exceptions and linked definitions/notices for each case."
+    },
+    {
+      "id": "FL-570.88",
+      "kind": "statute",
+      "reference": "570.88",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/570.88",
+      "edition": "2026",
+      "baseline_review": "OFFICIAL_SOURCE_REVIEWED",
+      "summary": "Agritourism; verify relevant predicates, exceptions and linked definitions/notices for each case."
+    },
+    {
+      "id": "RESEARCH-570.86",
+      "kind": "research_target",
+      "reference": "570.86",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/570.86",
+      "baseline_review": "NOT_VERIFIED_IN_THIS_TASK",
+      "summary": "Research target only; confirm current official location, text and applicability before use."
+    },
+    {
+      "id": "RESEARCH-570.89",
+      "kind": "research_target",
+      "reference": "570.89",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/570.89",
+      "baseline_review": "NOT_VERIFIED_IN_THIS_TASK",
+      "summary": "Research target only; confirm current official location, text and applicability before use."
+    },
+    {
+      "id": "RESEARCH-719",
+      "kind": "research_target",
+      "reference": "719",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter719",
+      "baseline_review": "NOT_VERIFIED_IN_THIS_TASK",
+      "summary": "Research target only; confirm current official location, text and applicability before use."
+    },
+    {
+      "id": "RESEARCH-692",
+      "kind": "research_target",
+      "reference": "692",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter692",
+      "baseline_review": "NOT_VERIFIED_IN_THIS_TASK",
+      "summary": "Research target only; confirm current official location, text and applicability before use."
+    },
+    {
+      "id": "RESEARCH-AFIDA",
+      "kind": "research_target",
+      "reference": "AFIDA",
+      "url": "https://www.fsa.usda.gov/programs-and-services/economic-and-policy-analysis/afida/index",
+      "baseline_review": "NOT_VERIFIED_IN_THIS_TASK",
+      "summary": "Research target only; confirm current official location, text and applicability before use."
+    }
+  ]
+}

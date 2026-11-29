@@ -1,0 +1,19 @@
+{
+  "profile": "florida-land-v0.1",
+  "status": "CANDIDATE",
+  "canonical": false,
+  "signed": false,
+  "ratified": false,
+  "authority": "DOMAIN_DECISION_SUPPORT_ONLY",
+  "source": "DOMAIN_SOURCE.md",
+  "entrypoint": "META_PROMPT_IT.txt",
+  "legal_baseline": "legal-register.json",
+  "case_contract": "case-template.json",
+  "evaluator": "evaluate.py",
+  "governance_admission": "PENDING",
+  "deployment": "NOT_DEPLOYED",
+  "historical_sources_admitted": false,
+  "creates_legal_rights": false,
+  "authorizes_capital": false,
+  "upstream_repository_commit": "0a0ece00ae53553a514dcb014302eea0002cc9f3"
+}

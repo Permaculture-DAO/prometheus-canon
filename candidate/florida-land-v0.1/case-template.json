@@ -1,0 +1,59 @@
+{
+  "profile": "florida-land-v0.1",
+  "case_id": "PROMETHEUS-FL-INTAKE-20261129",
+  "as_of": "2026-11-29",
+  "jurisdiction": "Florida; county/city UNKNOWN",
+  "parcel_id": "UNKNOWN",
+  "objective": "Intake only: no site-specific clearance requested or established",
+  "evidence": [],
+  "gates": [
+    {
+      "id": "G1",
+      "status": "HOLD",
+      "rationale": "Site facts, documents and competent review missing",
+      "reviewer": null,
+      "reviewed_on": null,
+      "evidence_ids": []
+    },
+    {
+      "id": "G2",
+      "status": "HOLD",
+      "rationale": "Site facts, documents and competent review missing",
+      "reviewer": null,
+      "reviewed_on": null,
+      "evidence_ids": []
+    },
+    {
+      "id": "G3",
+      "status": "HOLD",
+      "rationale": "Site facts, documents and competent review missing",
+      "reviewer": null,
+      "reviewed_on": null,
+      "evidence_ids": []
+    },
+    {
+      "id": "G4",
+      "status": "HOLD",
+      "rationale": "Site facts, documents and competent review missing",
+      "reviewer": null,
+      "reviewed_on": null,
+      "evidence_ids": []
+    },
+    {
+      "id": "G5",
+      "status": "HOLD",
+      "rationale": "Site facts, documents and competent review missing",
+      "reviewer": null,
+      "reviewed_on": null,
+      "evidence_ids": []
+    },
+    {
+      "id": "G6",
+      "status": "HOLD",
+      "rationale": "Site facts, documents and competent review missing",
+      "reviewer": null,
+      "reviewed_on": null,
+      "evidence_ids": []
+    }
+  ]
+}

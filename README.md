@@ -117,3 +117,7 @@ See [`PUBLICATION_BOUNDARY.md`](PUBLICATION_BOUNDARY.md).
 Founder publication lives in the Uwohali mirror.
 
 Legacy material remains outside the active canonical path unless formally reintroduced.
+
+## Candidate domain profiles
+
+- [Florida Regenerative Land & Development v0.1](candidate/florida-land-v0.1/README.md): cultivation, real estate, association governance and development diligence. Candidate, not ratified or signed; record checks create no legal rights, permits, capital authority or production deployment.

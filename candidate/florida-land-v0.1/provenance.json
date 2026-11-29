@@ -1,0 +1,42 @@
+{
+  "repository": "Permaculture-DAO/prometheus-canon",
+  "inspected_main": "0a0ece00ae53553a514dcb014302eea0002cc9f3",
+  "signature_verification_performed": false,
+  "historical_inputs": [
+    {
+      "filename": "12-PROMETHEUS_ROOT_SOURCE_MANIFEST_v1_0.md",
+      "sha256": "1d90d1e9da08c7636c85df7dc9c3da80549a0f9dee47afb2c6b91f777bb16727",
+      "authority": "HISTORICAL_INPUT_NOT_AUTOMATICALLY_ADMITTED"
+    },
+    {
+      "filename": "11-PROMETHEUS_AUTHORITY_LATTICE_v1_0.yaml",
+      "sha256": "fe730dcfba48ebd35bf216fe053b18dc9cbab4a3e430ce034f70cf2d5cbcd122",
+      "authority": "HISTORICAL_INPUT_NOT_AUTOMATICALLY_ADMITTED"
+    },
+    {
+      "filename": "08-PROMETHEUS_CIVILIZATIONAL_VENTURE_STUDIO_CONTROLLED_SOURCE_v6_2.md",
+      "sha256": "3710dbc02b63f43d74b7aa03fd2fa584e27ef26a9e0866add2139a296ea99ece",
+      "authority": "HISTORICAL_INPUT_NOT_AUTOMATICALLY_ADMITTED"
+    },
+    {
+      "filename": "13-PROMETHEUS_DETERMINISTIC_ARCHITECTURE_v2_0_DEFINITIVE_SOURCE.md",
+      "sha256": "83f42dcac3f9053b011eeb2b2963862d23c9ab0be35ee467499c99dcafd1e1c7",
+      "authority": "HISTORICAL_INPUT_NOT_AUTOMATICALLY_ADMITTED"
+    },
+    {
+      "filename": "10-PROMETHEUS_AETERNA_RISK_SYNERGY_CONTROLLED_SOURCE_v1_1.md",
+      "sha256": "1fc0656f60a73ef6c067e7a1a15e83e28dfdddd68575202ce47ad5e0ebd767d3",
+      "authority": "HISTORICAL_INPUT_NOT_AUTOMATICALLY_ADMITTED"
+    },
+    {
+      "filename": "09-PROMETHEUS_RAVEL_OPERATIONAL_SOURCE_v1_1.md",
+      "sha256": "ea5c228ff48ca1e30738aaa2eea8cf88e8c70c38726096ba43c0a6f03f3a9ff5",
+      "authority": "HISTORICAL_INPUT_NOT_AUTOMATICALLY_ADMITTED"
+    },
+    {
+      "filename": "21-PRM_FLGA_RUNTIME_SOURCE_RELEASE_HANDOFF_v1_0_RC1.md",
+      "sha256": "480c1e9a870502b06b704521dcd5987245a60ef9f1fb5760b22b64f3cf38eed3",
+      "authority": "HISTORICAL_INPUT_NOT_AUTOMATICALLY_ADMITTED"
+    }
+  ]
+}
