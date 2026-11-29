@@ -1,0 +1,47 @@
+{
+  "profile": "florida-land-v0.1",
+  "case_id": "PROMETHEUS-FL-INTAKE-20261129",
+  "as_of": "2026-11-29",
+  "outcome": "HOLD",
+  "action_authorized": false,
+  "legal_applicability_verified_by_software": false,
+  "gates": [
+    {
+      "id": "G1",
+      "asserted_status": "HOLD",
+      "effective_status": "HOLD",
+      "issues": []
+    },
+    {
+      "id": "G2",
+      "asserted_status": "HOLD",
+      "effective_status": "HOLD",
+      "issues": []
+    },
+    {
+      "id": "G3",
+      "asserted_status": "HOLD",
+      "effective_status": "HOLD",
+      "issues": []
+    },
+    {
+      "id": "G4",
+      "asserted_status": "HOLD",
+      "effective_status": "HOLD",
+      "issues": []
+    },
+    {
+      "id": "G5",
+      "asserted_status": "HOLD",
+      "effective_status": "HOLD",
+      "issues": []
+    },
+    {
+      "id": "G6",
+      "asserted_status": "HOLD",
+      "effective_status": "HOLD",
+      "issues": []
+    }
+  ],
+  "boundary": "Record checks only. No legal, ecological, capital or deployment approval."
+}
