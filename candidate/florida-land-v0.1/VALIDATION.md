@@ -10,3 +10,5 @@ Date: 2026-11-29.
 - scripts/verify_release.sh expects SHA256_SUMS.txt, which is absent at inspected main HEAD. This pre-existing release-workflow prerequisite is reported rather than synthesizing a new signed manifest.
 
 Reproduce: commands in README.md. Checksum sidecar is integrity only.
+
+CI follow-up: gitleaks initially misclassified the public profile identifier as a generic API key because of its label. The label was clarified; no credential was present. Full redacted scan rerun after correction.

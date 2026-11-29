@@ -1,6 +1,6 @@
 # PROMETHEUS Florida Land Domain Profile v0.1
 
-Status: CANDIDATE / NOT RATIFIED / NOT SIGNED. Profile key: florida-land-v0.1 (candidate-local identifier, not a globally admitted Source ID). Date: 2026-11-29.
+Status: CANDIDATE / NOT RATIFIED / NOT SIGNED. Profile identifier: florida-land-v0.1 (candidate-local identifier, not a globally admitted Source ID). Date: 2026-11-29.
 
 ## Scope and professional disciplines
 
